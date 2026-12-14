@@ -669,10 +669,10 @@ const dataPackVersions: Record<string, number[] | number> = {
 
 	"26.1-snapshot-11":[100,0],
 
-	"26.1 Pre-Release 1":[101,0],
-	"26.1 Pre-Release 2":[101,0],
+	"26.1-pre1":[101,0],
+	"26.1-pre2":[101,0],
 
-	"26.1 Pre-Release 3":[101,1],
+	"26.1-pre3":[101,1],
 	"26.1":[101,1],
 	"26.1.1":[101,1],
 
@@ -692,14 +692,14 @@ const dataPackVersions: Record<string, number[] | number> = {
 	
 	"26.2-snapshot-8":[106,0],
 	
-	"26.2 Pre-Release 1":[106.1],
+	"26.2-pre1":[106.1],
 	
-	"26.2 Pre-Release 2":[107.0],
-	"26.2 Pre-Release 3":[107.0],
+	"26.2-pre2":[107.0],
+	"26.2-pre3":[107.0],
 	
-	"26.2 Pre-Release 4":[107.1],
-	"26.2 Pre-Release 5":[107.1],
-	"26.2 Pre-Release 6":[107.1],
+	"26.2-pre4":[107.1],
+	"26.2-pre5":[107.1],
+	"26.2-pre6":[107.1],
 	"26.2":[107.1],
 	
 	"26.3-snapshot-1":[108,0],
@@ -715,9 +715,9 @@ const dataPackVersions: Record<string, number[] | number> = {
 	"26.3-snapshot-9":[117,0],
 	"26.3-snapshot-10":[118,0],
 	
-	"26.3 Pre-Release 1":[119,0],
-	"26.3 Pre-Release 2":[120,0],
-	"26.3 Pre-Release 3":[121,0],
+	"26.3-pre1":[119,0],
+	"26.3-pre2":[120,0],
+	"26.3-pre3":[121,0],
 	
 	"26.3":[121,0],
 	
@@ -726,9 +726,24 @@ const dataPackVersions: Record<string, number[] | number> = {
 	"26.4-snapshot-3":[123,0],
 	"26.4-snapshot-4":[124,0],
 	"26.4-snapshot-5":[125,0],
-	"26.4-snapshot-6":[125,1]
+	"26.4-snapshot-6":[125,1],
+	
+	"26.4-snapshot-7":[126,0],
+	"26.4-snapshot-8":[127,0],
+	"26.4-snapshot-9":[128,0],
+	"26.4-snapshot-10":[128,0],
+	
+	"26.4-pre1":[128,1],
+	"26.4-pre2":[128,2],
+	"26.4-pre3":[128,2],
+	
+	"26.4-rc1":[129,0],
+	
+	"26.4":[129.0],
+	
+	"26.4.1-rc1":[129.0]
 
-	//26.10.28更新
+	//26.12.14更新
 
 };
 
@@ -1586,9 +1601,9 @@ const resourcePackVersions: Record<string, number[] | number> = {
 
 	"26.1-snapshot-11":[83,0],
 
-	"26.1 Pre-Release 1":[84,0],
-	"26.1 Pre-Release 2":[84,0],
-	"26.1 Pre-Release 3":[84,0],
+	"26.1-pre1":[84,0],
+	"26.1-pre2":[84,0],
+	"26.1-pre3":[84,0],
 	"26.1":[84,0],
 	"26.1.1":[84,0],
 
@@ -1606,12 +1621,12 @@ const resourcePackVersions: Record<string, number[] | number> = {
 	"26.2-snapshot-7":[87,0],
 	"26.2-snapshot-8":[87,0],
 	
-	"26.2 Pre-Release 1":[88,0],
-	"26.2 Pre-Release 2":[88.0],
-	"26.2 Pre-Release 3":[88.0],
-	"26.2 Pre-Release 4":[88.0],
-	"26.2 Pre-Release 5":[88.0],
-	"26.2 Pre-Release 6":[88.0],
+	"26.2-pre1":[88,0],
+	"26.2-pre2":[88.0],
+	"26.2-pre3":[88.0],
+	"26.2-pre4":[88.0],
+	"26.2-pre5":[88.0],
+	"26.2-pre6":[88.0],
 	"26.2":[88.0],
 	
 	"26.3-snapshot-1":[89,0],
@@ -1627,9 +1642,9 @@ const resourcePackVersions: Record<string, number[] | number> = {
 	"26.3-snapshot-9":[96,0],
 	"26.3-snapshot-10":[97,0],
 	
-	"26.3 Pre-Release 1":[97,1],
-	"26.3 Pre-Release 2":[97,1],
-	"26.3 Pre-Release 3":[97,1],
+	"26.3-pre1":[97,1],
+	"26.3-pre2":[97,1],
+	"26.3-pre3":[97,1],
 	
 	"26.3":[97,1],
 	
@@ -1638,9 +1653,24 @@ const resourcePackVersions: Record<string, number[] | number> = {
 	"26.4-snapshot-3":[100,0],
 	"26.4-snapshot-4":[100,1],
 	"26.4-snapshot-5":[100,2],
-	"26.4-snapshot-6":[101,0]
+	"26.4-snapshot-6":[101,0],
+	
+	"26.4-snapshot-7":[102,0],
+	"26.4-snapshot-8":[103,0],
+	"26.4-snapshot-9":[104,0],
+	"26.4-snapshot-10":[104,0],
+	
+	"26.4-pre1":[104,0],
+	"26.4-pre2":[104,0],
+	"26.4-pre3":[104,0],
+	
+	"26.4-rc1":[104,0],
+	
+	"26.4":[104,0],
+	
+	"26.4.1-rc1":[104,0]
 
-	//26.10.28更新
+	//26.12.14更新
 
 };
 

@@ -134,6 +134,16 @@ This extension does not add any additional settings.
 ### 1.4.0
 - Added Version "26.4-snapshot-1"～"26.4-snapshot-6"
 
+### 1.4.1
+- Added Version "26.4-snapshot-7"～"26.4-snapshot-10"
+- Added Version "26.4-rc1"
+- Added Version "26.4"
+- Added Version "26.4.1-rc1"
+- Unified inconsistent version naming formats for 26.1 to 26.3:
+  - Pre-Release X -> -preX (e.g., "26.1 Pre-Release 1" -> "26.1-pre1")
+  - Note: "-rc" stands for Release Candidate.
+
+
 ## More Information
 
 - [Visual Studio Code Extensions Guide](https://code.visualstudio.com/api)
