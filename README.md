@@ -143,6 +143,8 @@ This extension does not add any additional settings.
   - Pre-Release X -> -preX (e.g., "26.1 Pre-Release 1" -> "26.1-pre1")
   - Note: "-rc" stands for Release Candidate.
 
+### 1.4.2
+- Fixed incorrect data pack format values for "26.4" and "26.4.1-rc1"
 
 ## More Information
 
